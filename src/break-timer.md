@@ -69,7 +69,7 @@ Set actions to run when card counting is done.
 2. Hide Anki
 2. Sync Anki
 
-3. Open Leaderboard: addon: [🏆Anki Leaderboard](https://ankiweb.net/shared/info/175794613)
+3. Open Leaderboard: addon: [🏆Anki Leaderboard](https://ankiweb.net/shared/info/1338651223)
     Opens the add-on's leaderboard window. 
 
 4. Restart Anki: add-on: [🔂AnkiRestart V2](https://ankiweb.net/shared/info/1766024579)

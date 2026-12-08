@@ -16,7 +16,7 @@
 [![Anki Leadearborad](https://img.shields.io/discord/1215610525212344350?label=Anki%20Leaderboard&logo=discord&logoColor=fff)](https://discord.gg/n6JgywmDrn) [![Anki](https://img.shields.io/discord/368267295601983490?label=Anki&logo=discord&logoColor=fff)](https://discord.gg/ytda36s37p) <br>
 
 
-Use RP (Rich Presence, activity status) in Discord for desktop to display your [Anki leaderboard](https://ankiweb.net/shared/info/175794613) scores in Discord in real time (score display only, no direct communication with the leaderboard). The status updates every 15 seconds and the icon display changes based on reviews, time, etc. This add-on is not related to the official Discord or the official Anki.
+Use RP (Rich Presence, activity status) in Discord for desktop to display your [Anki leaderboard](https://ankiweb.net/shared/info/1338651223) scores in Discord in real time (score display only, no direct communication with the leaderboard). The status updates every 15 seconds and the icon display changes based on reviews, time, etc. This add-on is not related to the official Discord or the official Anki.
 
 ![alt text](https://shigeyukey.github.io/shige-addons-wiki/images/discord-rp-for-anki-leaderboard/05.png)
 
@@ -94,7 +94,7 @@ You can change the type of large images displayed on Discord. The values display
 ![alt text](https://shigeyukey.github.io/shige-addons-wiki/images/discord-rp-for-anki-leaderboard/16.png)
 
 
-* **League:** The icons change to 4 different types depending on the league. To use this feature, you need to be already syncing using the add-on [Anki leaderboard](https://ankiweb.net/shared/info/175794613). (There is no function to identify the exact league rank.)
+* **League:** The icons change to 4 different types depending on the league. To use this feature, you need to be already syncing using the add-on [Anki leaderboard](https://ankiweb.net/shared/info/1338651223). (There is no function to identify the exact league rank.)
 
 ![alt text](https://shigeyukey.github.io/shige-addons-wiki/images/discord-rp-for-anki-leaderboard/11.png)<br>
 ![alt text](https://shigeyukey.github.io/shige-addons-wiki/images/discord-rp-for-anki-leaderboard/17.png)
@@ -142,7 +142,7 @@ You can hide the Discord icon in the top toolbar. This option requires restartin
 #### Show User Info button
 
 
-This add-on displays the User Info from the [Anki leaderboard](https://ankiweb.net/shared/info/175794613) and shows the time of your last review. If you dislike these features you can disable them optionally. (this button won't display for you but only for other users)
+This add-on displays the User Info from the [Anki leaderboard](https://ankiweb.net/shared/info/1338651223) and shows the time of your last review. If you dislike these features you can disable them optionally. (this button won't display for you but only for other users)
 
 ![alt text](https://shigeyukey.github.io/shige-addons-wiki/images/discord-rp-for-anki-leaderboard/21.png)
 

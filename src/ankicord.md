@@ -24,7 +24,7 @@ This add-on is a customized version(fork) for Anki24+ of a discontinued developm
 
 ## Related add-ons
  1. [📱Anki Discord Sidebar - Chat room within Anki (Created by Shige)](https://ankiweb.net/shared/info/33855257)
- 1. [🏆Anki Leaderboard - Compete with friends to boost motivation (Fork by Shige)](https://ankiweb.net/shared/info/175794613)
+ 1. [🏆Anki Leaderboard - Compete with friends to boost motivation (Fork by Shige)](https://ankiweb.net/shared/info/1338651223)
 
 
 
