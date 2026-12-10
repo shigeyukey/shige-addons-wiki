@@ -5,6 +5,13 @@
 
 
 
+### 🟢Edit 2026-12-09 : I created a new add-on page. Anki Leaderboard V1 can no longer be updated due to a bug, so future development will be done on this new page.
+### new add-on page : [🏆️Anki Leaderboard V2](https://ankiweb.net/shared/info/1338651223)
+### new add-on code : `1338651223`
+
+<br>
+
+
 
 <a href="http://patreon.com/Shigeyuki" target="_blank">
   <img src="https://github.com/shigeyukey/Pokemanki-Gold/assets/124401518/8408c164-e95c-4e40-98c1-393b03e04bcb" alt="banner_shigeyuki_2">
